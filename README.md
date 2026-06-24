@@ -22,12 +22,6 @@ The website emphasizes clean layouts, smooth animations, and strong visual hiera
 
 This project was created for learning and practice, especially to improve my skills in building responsive, interactive, and animated user interfaces using React and modern frontend technologies.
 
-## 📚 Learning Source
-
-This project was inspired and guided by tutorials from YouTube.
-
-All credits for the original tutorial and guidance go to the creator. This project is a personal implementation and adaptation for learning purposes.
-
 ## ✨ Features
 
 * Professional and modern UI design
